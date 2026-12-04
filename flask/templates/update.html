@@ -1,0 +1,91 @@
+
+{% extends "base.html" %}
+
+{% block title %}Update ToDo{% endblock title %}
+
+{% block body %}
+
+<div class="container">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <div class="card shadow-sm">
+
+                <div class="card-header bg-primary text-white">
+
+                    <h4 class="mb-0">
+                        Update ToDo
+                    </h4>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <form action="/update/{{ todo.sno }}"
+                          method="POST">
+
+
+                        <div class="mb-3">
+
+                            <label for="title" class="form-label">
+                                ToDo Title
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   name="title"
+                                   id="title"
+                                   value="{{ todo.title }}"
+                                   maxlength="200"
+                                   required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="desc" class="form-label">
+                                ToDo Description
+                            </label>
+
+                            <textarea class="form-control"
+                                      name="desc"
+                                      id="desc"
+                                      rows="4"
+                                      maxlength="500"
+                                      required>{{ todo.desc }}</textarea>
+
+                        </div>
+
+
+                        <button type="submit"
+                                class="btn btn-primary">
+
+                            Update
+
+                        </button>
+
+
+                        <a href="/"
+                           class="btn btn-secondary">
+
+                            Cancel
+
+                        </a>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock body %}

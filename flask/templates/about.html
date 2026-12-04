@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock title %}
+{% block body %}
+
+<!-- Icons + small custom styles -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+  .hero {
+    background: linear-gradient(135deg, #dc3545, #ff7b54);
+    color: #fff;
+    padding: 70px 0;
+    border-radius: 0 0 30px 30px;
+  }
+  .step-card {
+    border: none;
+    border-radius: 16px;
+    transition: transform .2s, box-shadow .2s;
+  }
+  .step-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+  }
+  .step-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 15px;
+    color: #fff;
+  }
+</style>
+
+<!-- Hero -->
+<div class="hero text-center mb-5">
+  <div class="container">
+    <h1 class="display-4 fw-bold">About WHATTODO</h1>
+    <p class="lead mb-4">Write it down. Get it done. Never forget a task again.</p>
+    <a href="/" class="btn btn-light btn-lg fw-semibold">
+      <i class="bi bi-plus-circle"></i> Start Adding Tasks
+    </a>
+  </div>
+</div>
+
+<!-- How it works -->
+<div class="container mb-5">
+  <h2 class="text-center fw-bold mb-4">How it works</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card step-card shadow-sm h-100 text-center p-4">
+        <div class="step-icon bg-success"><i class="bi bi-plus-lg"></i></div>
+        <h5 class="fw-bold">1. Add</h5>
+        <p class="text-muted mb-0">Type a title and a short description, then click Submit.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card step-card shadow-sm h-100 text-center p-4">
+        <div class="step-icon bg-primary"><i class="bi bi-pencil-square"></i></div>
+        <h5 class="fw-bold">2. Update</h5>
+        <p class="text-muted mb-0">Plans changed? Click Update and edit your task anytime.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card step-card shadow-sm h-100 text-center p-4">
+        <div class="step-icon bg-danger"><i class="bi bi-trash3"></i></div>
+        <h5 class="fw-bold">3. Delete</h5>
+        <p class="text-muted mb-0">Finished a task? Delete it and keep your list clean.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Made by -->
+<div class="container mb-5">
+  <div class="p-4 bg-body-tertiary rounded-4 text-center">
+    <h5 class="fw-bold mb-1">Made by Sushant</h5>
+    <p class="text-muted mb-2">A Flask learning project, built with Python, SQLite and Bootstrap.</p>
+    <!-- Add your links here -->
+    <a href="https://github.com/sushantbhati2007-rgb" class="text-decoration-none me-3"><i class="bi bi-github"></i> GitHub</a>
+    <a href="https://www.linkedin.com/in/sushant-bhati-3245a03b3" class="text-decoration-none"><i class="bi bi-linkedin"></i> LinkedIn</a>
+</div>
+</div>
+
+{% endblock body %}
